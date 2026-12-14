@@ -1,0 +1,4 @@
+Projet jetable hk2026-terea-exercice-3ed88a4e36e14588a1725454b0de82c9
+Cycle 1 healthy en 35.5 s, garde vide
+Cycle 2 healthy en 33.5 s, garde vide
+PASS — le marqueur du premier cycle a disparu après la réinitialisation.

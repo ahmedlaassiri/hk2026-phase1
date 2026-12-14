@@ -1,0 +1,17 @@
+12 services running hk2026-terea-airgap-0326f071
+Fresh candidate healthy in 36.0s, with isolated Docker networks, no build network, cached images, and all nine locked images.
+key check 202
+key check 403
+(0,)
+
+{
+  "n2 overwrite AccessDenied": 2,
+  "n2 if-none-match PreconditionFailed": 2,
+  "n2 delete AccessDenied": 2,
+  "n2 delete-version AccessDenied": 2,
+  "n3 overwrite AccessDenied": 2,
+  "n3 if-none-match PreconditionFailed": 2,
+  "n3 delete AccessDenied": 2,
+  "n3 delete-version AccessDenied": 2
+}
+

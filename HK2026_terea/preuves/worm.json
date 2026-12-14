@@ -1,0 +1,10 @@
+{
+  "n2 overwrite AccessDenied": 2,
+  "n2 if-none-match PreconditionFailed": 2,
+  "n2 delete AccessDenied": 2,
+  "n2 delete-version AccessDenied": 2,
+  "n3 overwrite AccessDenied": 2,
+  "n3 if-none-match PreconditionFailed": 2,
+  "n3 delete AccessDenied": 2,
+  "n3 delete-version AccessDenied": 2
+}

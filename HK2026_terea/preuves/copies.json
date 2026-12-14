@@ -1,0 +1,8 @@
+{
+  "batches": 1800,
+  "events": 900000,
+  "versions": 5400,
+  "manifests": 3600,
+  "max_seconds": 3.835358,
+  "late_batches": 0
+}
