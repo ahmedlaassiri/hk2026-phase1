@@ -1,0 +1,13 @@
+groups:
+  - name: jury_database_totals
+    rules:
+      # Match the unlabelled sum(hk_rejections_total) in dashboard D.
+      - record: hk_db_rows_rejections
+        expr: sum(hk_db_rows_rejections_by_server)
+      # The containerd collector may omit per-container network counters.
+      # Prefer cAdvisor whenever it reports the same project and service.
+      - record: container_network_receive_bytes_total
+        expr: |
+          hk_network_receive_bytes_total{job="api"}
+          unless on (container_label_com_docker_compose_project,service)
+          container_network_receive_bytes_total{job="cadvisor",service="api"}
