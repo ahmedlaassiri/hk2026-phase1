@@ -1,0 +1,7 @@
+# Only the submission is versioned: the team folder, its ZIP and its SHA-256.
+/*
+!/.gitignore
+!/README.md
+!/HK2026_terea/
+!/HK2026_terea.zip
+!/HK2026_terea.sha256
